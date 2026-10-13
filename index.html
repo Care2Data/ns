@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Care2Data identifiers</title>
+<style>
+  :root { --bg: #ffffff; --ink: #1b2430; --muted: #5a6675; --rule: #d8dee6; --accent: #27548a; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #11161d; --ink: #e5ebf1; --muted: #9aa7b6; --rule: #2a3542; --accent: #8ab4e6; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 3rem 1rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .5rem; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: .92em; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  p.note { color: var(--muted); font-size: .92rem; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Care2Data identifiers</h1>
+  <p>Persistent identifiers for the ontologies and vocabularies published by Care2Data, under
+    <code>https://w3id.org/care2data/</code>.</p>
+  <table>
+    <tr><th>Path</th><th>Contents</th></tr>
+    <tr><td><code>ctx/</code></td><td>Terms of Care2Data's contextualisation registry: ISO/IEC 11179 metadata elements
+      that extend the SOLICIT ontologies. Published releases will appear here.</td></tr>
+  </table>
+  <p class="note">The SOLICIT ontologies are published by the European Commission's Joint Research Centre and keep their
+    own identifiers. Identifiers under <code>w3id.org/care2data/</code> are Care2Data's, and are not issued or endorsed
+    by the JRC.</p>
+</main>
+</body>
+</html>
