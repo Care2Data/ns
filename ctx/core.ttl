@@ -1,0 +1,43 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ctx: <https://w3id.org/care2data/ctx/> .
+@prefix slcto: <https://data.jrc.ec.europa.eu/dataset/SOLICIT_IndicatorOntology#> .
+
+ctx:core
+    a owl:Ontology ;
+    dcterms:creator "Care2Data" ;
+    dcterms:description "Domain-neutral terms that extend the SOLICIT Indicator Ontology. Holds the annotation properties that link ISO/IEC 11179 facets to concepts and taxonomy branches to one another, and that give a value domain its unit or its permissible values."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:rights "Copyright 2026 Care2Data. Licensed under Creative Commons Attribution 4.0 International. Extends the SOLICIT Indicator Ontology of the European Commission's Joint Research Centre (data collection id-00410), reused under Commission Decision 2011/833/EU with attribution. Not a product of the JRC and not endorsed by the JRC or the European Commission."@en ;
+    dcterms:title "Care2Data core extension tier"@en ;
+    owl:imports <https://data.jrc.ec.europa.eu/dataset/2024_03_19/SOLICIT_IndicatorOntology> ;
+    owl:versionIRI <https://w3id.org/care2data/ctx/core/2026-12-08/core.ttl> .
+
+ctx:CTX_0000001
+    a owl:AnnotationProperty ;
+    rdfs:isDefinedBy ctx:core ;
+    skos:definition "Links an ISO/IEC 11179 facet (an object class or a property) to the concept that gives it its meaning. Two facets of one notion share one concept."@en ;
+    skos:prefLabel "has meaning"@en .
+
+ctx:CTX_0000002
+    a owl:AnnotationProperty ;
+    rdfs:isDefinedBy ctx:core ;
+    rdfs:subPropertyOf rdfs:seeAlso ;
+    skos:definition "Links a class to a topic group or element in another branch of the taxonomy. An annotation, so a reasoner never reads it as a second parent."@en ;
+    skos:prefLabel "see also branch"@en .
+
+ctx:CTX_0000003
+    a owl:AnnotationProperty ;
+    rdfs:isDefinedBy ctx:core ;
+    skos:definition "Gives the unit of measure of an ISO/IEC 11179 value domain as a UCUM code, for example mmol/mol. A value domain has at most one. An annotation, so a reasoner never reads it."@en ;
+    skos:prefLabel "has unit"@en .
+
+ctx:CTX_0000004
+    a owl:AnnotationProperty ;
+    rdfs:isDefinedBy ctx:core ;
+    skos:definition "Links an enumerated ISO/IEC 11179 value domain to one of its permissible values: a concept (skos:Concept) whose notation is the value and whose label is its meaning."@en ;
+    skos:prefLabel "has permissible value"@en .

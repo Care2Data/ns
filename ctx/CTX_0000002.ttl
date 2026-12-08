@@ -1,0 +1,22 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ctx: <https://w3id.org/care2data/ctx/> .
+@prefix slcto: <https://data.jrc.ec.europa.eu/dataset/SOLICIT_IndicatorOntology#> .
+
+ctx:CTX_0000002
+    a owl:AnnotationProperty ;
+    rdfs:isDefinedBy ctx:core ;
+    rdfs:subPropertyOf rdfs:seeAlso ;
+    skos:definition "Links a class to a topic group or element in another branch of the taxonomy. An annotation, so a reasoner never reads it as a second parent."@en ;
+    skos:prefLabel "see also branch"@en .
+
+ctx:core
+    dcterms:creator "Care2Data" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:rights "Copyright 2026 Care2Data. Licensed under Creative Commons Attribution 4.0 International. Extends the SOLICIT Indicator Ontology of the European Commission's Joint Research Centre (data collection id-00410), reused under Commission Decision 2011/833/EU with attribution. Not a product of the JRC and not endorsed by the JRC or the European Commission."@en ;
+    dcterms:title "Care2Data core extension tier"@en ;
+    owl:versionIRI <https://w3id.org/care2data/ctx/core/2026-12-08/core.ttl> .

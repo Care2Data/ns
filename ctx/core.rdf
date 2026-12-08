@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <owl:AnnotationProperty rdf:about="https://w3id.org/care2data/ctx/CTX_0000002">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#seeAlso"/>
+    <skos:definition xml:lang="en">Links a class to a topic group or element in another branch of the taxonomy. An annotation, so a reasoner never reads it as a second parent.</skos:definition>
+    <skos:prefLabel xml:lang="en">see also branch</skos:prefLabel>
+    <rdfs:isDefinedBy>
+      <owl:Ontology rdf:about="https://w3id.org/care2data/ctx/core">
+        <owl:imports rdf:resource="https://data.jrc.ec.europa.eu/dataset/2024_03_19/SOLICIT_IndicatorOntology"/>
+        <dcterms:rights xml:lang="en">Copyright 2026 Care2Data. Licensed under Creative Commons Attribution 4.0 International. Extends the SOLICIT Indicator Ontology of the European Commission's Joint Research Centre (data collection id-00410), reused under Commission Decision 2011/833/EU with attribution. Not a product of the JRC and not endorsed by the JRC or the European Commission.</dcterms:rights>
+        <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <dcterms:creator>Care2Data</dcterms:creator>
+        <dcterms:title xml:lang="en">Care2Data core extension tier</dcterms:title>
+        <dcterms:description xml:lang="en">Domain-neutral terms that extend the SOLICIT Indicator Ontology. Holds the annotation properties that link ISO/IEC 11179 facets to concepts and taxonomy branches to one another, and that give a value domain its unit or its permissible values.</dcterms:description>
+        <owl:versionIRI rdf:resource="https://w3id.org/care2data/ctx/core/2026-12-08/core.ttl"/>
+      </owl:Ontology>
+    </rdfs:isDefinedBy>
+  </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://w3id.org/care2data/ctx/CTX_0000001">
+    <skos:definition xml:lang="en">Links an ISO/IEC 11179 facet (an object class or a property) to the concept that gives it its meaning. Two facets of one notion share one concept.</skos:definition>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/care2data/ctx/core"/>
+    <skos:prefLabel xml:lang="en">has meaning</skos:prefLabel>
+  </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://w3id.org/care2data/ctx/CTX_0000004">
+    <skos:definition xml:lang="en">Links an enumerated ISO/IEC 11179 value domain to one of its permissible values: a concept (skos:Concept) whose notation is the value and whose label is its meaning.</skos:definition>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/care2data/ctx/core"/>
+    <skos:prefLabel xml:lang="en">has permissible value</skos:prefLabel>
+  </owl:AnnotationProperty>
+  <owl:AnnotationProperty rdf:about="https://w3id.org/care2data/ctx/CTX_0000003">
+    <skos:prefLabel xml:lang="en">has unit</skos:prefLabel>
+    <skos:definition xml:lang="en">Gives the unit of measure of an ISO/IEC 11179 value domain as a UCUM code, for example mmol/mol. A value domain has at most one. An annotation, so a reasoner never reads it.</skos:definition>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/care2data/ctx/core"/>
+  </owl:AnnotationProperty>
+</rdf:RDF>

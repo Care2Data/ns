@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <owl:AnnotationProperty rdf:about="https://w3id.org/care2data/ctx/CTX_0000004">
+    <rdfs:isDefinedBy>
+      <rdf:Description rdf:about="https://w3id.org/care2data/ctx/core">
+        <dcterms:creator>Care2Data</dcterms:creator>
+        <dcterms:title xml:lang="en">Care2Data core extension tier</dcterms:title>
+        <owl:versionIRI rdf:resource="https://w3id.org/care2data/ctx/core/2026-12-08/core.ttl"/>
+        <dcterms:rights xml:lang="en">Copyright 2026 Care2Data. Licensed under Creative Commons Attribution 4.0 International. Extends the SOLICIT Indicator Ontology of the European Commission's Joint Research Centre (data collection id-00410), reused under Commission Decision 2011/833/EU with attribution. Not a product of the JRC and not endorsed by the JRC or the European Commission.</dcterms:rights>
+        <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+      </rdf:Description>
+    </rdfs:isDefinedBy>
+    <skos:definition xml:lang="en">Links an enumerated ISO/IEC 11179 value domain to one of its permissible values: a concept (skos:Concept) whose notation is the value and whose label is its meaning.</skos:definition>
+    <skos:prefLabel xml:lang="en">has permissible value</skos:prefLabel>
+  </owl:AnnotationProperty>
+</rdf:RDF>
